@@ -1,5 +1,6 @@
+**Things to Add:**
+
 > - Administration
-> --- Installation
 > --- Update & Upgrade
 > ----- Update (f.e. 10.0 to 1.0.1)
 > ----- Upgrade (f.e. 1.0.0 to 2.0.0)
@@ -23,6 +24,7 @@
 
 **Here are the things already being worked on:**
 
+* Nothing yet
 
 
 **Things done:**
@@ -32,5 +34,6 @@
 
 
 Please Note: If you are creating any documents, please edit this page and add the name of the doc, with your name in the "**Here are the things already being worked on:**" section. 
+
 
 
