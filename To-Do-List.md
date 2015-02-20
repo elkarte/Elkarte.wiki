@@ -1,0 +1,31 @@
+> - Administration
+> --- Installation
+> --- Update & Upgrade
+> ----- Update (f.e. 10.0 to 1.0.1)
+> ----- Upgrade (f.e. 1.0.0 to 2.0.0)
+> --- Migration
+> --- Server Settings
+> --- Forum Settings
+> --- Permissions
+> --- ...and all the other functions of ElkArte
+> - Customization
+> --- Installation of Addons
+> --- Installation of Themes
+> - Coding
+> --- Coding ElkArte (?)
+> --- Coding Addons
+> --- Coding Themes
+> - Languages
+> --- Installation
+> --- Translation
+> - Glossary
+
+
+Here are the things already being worked on:
+
+
+
+Things done:
+
+Guide on installing Elkarte; can be found by clicking [url=https://github.com/elkarte/Elkarte/wiki/Installation]here[/url]
+Information about Member Groups; can be found by clicking  [https://github.com/elkarte/Elkarte/wiki/Member-Groups](here)
