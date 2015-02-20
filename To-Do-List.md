@@ -21,11 +21,16 @@
 > - Glossary
 
 
-Here are the things already being worked on:
+**Here are the things already being worked on:**
 
 
 
-Things done:
+**Things done:**
 
-Guide on installing Elkarte; can be found by clicking [url=https://github.com/elkarte/Elkarte/wiki/Installation]here[/url]
-Information about Member Groups; can be found by clicking  [https://github.com/elkarte/Elkarte/wiki/Member-Groups](here)
+* Guide on installing Elkarte; can be found by clicking [url=https://github.com/elkarte/Elkarte/wiki/Installation]
+* Information about Member Groups; can be found by clicking  [https://github.com/elkarte/Elkarte/wiki/Member-Groups]
+
+
+Please Note: If you are creating any documents, please edit this page and add the name of the doc, with your name in the "**Here are the things already being worked on:**" section. 
+
+
