@@ -29,7 +29,7 @@
 
 **Things done:**
 
-* Guide on installing Elkarte; can be found by clicking [url=https://github.com/elkarte/Elkarte/wiki/Installation]
+* Guide on installing Elkarte; can be found by clicking [https://github.com/elkarte/Elkarte/wiki/Installation]
 * Information about Member Groups; can be found by clicking  [https://github.com/elkarte/Elkarte/wiki/Member-Groups]
 
 
