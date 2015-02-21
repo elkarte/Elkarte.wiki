@@ -15,7 +15,7 @@ This checklist is intended to be used as a template for the preparation of any r
    * run ```generate_detailed-version.php``` from the root directory
    * move the newly generated ```detailed-version.js``` out of the package directory
    * delete ```generate_detailed-version.php```
-- [ ] Verify all the files changed during the preparation of the patch have the correct version number. The following git command can be used to have a list of all the files changed between two branched.
+- [ ] Verify all the files changed during the preparation of the patch have the correct version number. The following git command can be used to have a list of all the files changed between two branches.
 ```
 git log --name-only --pretty=oneline --full-index master..patch_1-0-x | grep -vE '^[0-9a-f]{40} ' | sort | uniq
 ```
