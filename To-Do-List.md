@@ -2,7 +2,7 @@
 
 | Things To Add           | Name of Doc Writer(s)         | Doc Not Started | Doc Work In Progress | Doc Completed 
 |-----------------------|---------------------------|---------------------------|---------------------------| --------------------------- | 
-| [Requirements](Requirements) | Name(s) Here  |  |   |  ✓ | 
+| [Requirements](Requirements) |   |  |   |  ✓ | 
 | [Installation] (Installation) | Mstcool |  |   | ✓  |
 | [Update & Upgrade] (Update & Upgrade)  |  | ✓ |   |   | 
 | [Migration] (Migration) |   | ✓ |   |   |   |
