@@ -3,12 +3,12 @@
 | Things To Add           | Name of Doc Writer(s)         | Doc Not Started | Doc Work In Progress | Doc Completed | Link To Document |
 |-----------------------|---------------------------|---------------------------|---------------------------| --------------------------- | --------------------------- |
 | [Requirements](Requirements) | Name(s) Here  |  |   |  ✓ | https://github.com/elkarte/Elkarte/wiki/Requirements  |
-| Installation | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Installation  |
-| Update & Upgrade  |  | ✓ |   |   |   |
-| Migration |   | ✓ |   |   |   |
-| Maillist Center |  | ✓ |   |   |   |
-| News and Newsletters |  | ✓ |   |   |   |
-| Package Manager |   | ✓ |   |   |   |
+| [Installation] (Installation) | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Installation  |
+| [Update & Upgrade] (Update & Upgrade)  |  | ✓ |   |   |   |
+| [Migration] (Migration) |   | ✓ |   |   |   |
+| [Maillist Center] (Maillist Center) |  | ✓ |   |   |   |
+| [News and Newsletters] (News and Newsletters) |  | ✓ |   |   |   |
+| [Package Manager] (Package Manager) |   | ✓ |   |   |   |
 | Core Features | Mstcool  |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Core-Features/_edit  |
 | Features and Options |   | ✓ |   |   |   |
 | Server Settings |   | ✓ |   |   |   |
