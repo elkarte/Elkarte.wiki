@@ -1,25 +1,23 @@
 **Things to Add:**
 
-> - Administration
-> --- Update & Upgrade
-> ----- Update (f.e. 10.0 to 1.0.1)
-> ----- Upgrade (f.e. 1.0.0 to 2.0.0)
-> --- Migration
-> --- Server Settings
-> --- Forum Settings
-> --- Permissions
-> --- ...and all the other functions of ElkArte
-> - Customization
-> --- Installation of Addons
-> --- Installation of Themes
-> - Coding
-> --- Coding ElkArte (?)
-> --- Coding Addons
-> --- Coding Themes
-> - Languages
-> --- Installation
-> --- Translation
-> - Glossary
+* Administration
+*  Update & Upgrade
+
+* Migration
+* Server Settings
+*  Forum Settings
+*  Permissions
+
+* Customization
+* Installation of Addons
+*  Installation of Themes
+*  Coding
+
+*  Coding Addons
+*  Coding Themes
+*  Languages
+*  Translation
+*  Glossary
 
 
 **Here are the things already being worked on:**
