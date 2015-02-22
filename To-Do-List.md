@@ -2,7 +2,7 @@
 
 | Things To Add           | Name of Doc Writer(s)         | Doc Not Started | Doc Work In Progress | Doc Completed | Link To Document |
 |-----------------------|---------------------------|---------------------------|---------------------------| --------------------------- | --------------------------- |
-| Requirements | Name(s) Here  | ✓ |   |   |   |
+| Requirements | Name(s) Here  |  |   |  ✓ | https://github.com/elkarte/Elkarte/wiki/Requirements  |
 | Installation | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Installation  |
 | Update & Upgrade  |  | ✓ |   |   |   |
 | Migration |   | ✓ |   |   |   |
