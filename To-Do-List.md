@@ -1,6 +1,6 @@
 **Things to Add:**
 
-| Things To Add           | Names of Doc Writers         | Doc Not Started | Doc Work In Progress | Doc Completed | Link To Document |
+| Things To Add           | Name of Doc Writer(s)         | Doc Not Started | Doc Work In Progress | Doc Completed | Link To Document |
 |-----------------------|---------------------------|---------------------------|---------------------------| --------------------------- | --------------------------- |
 | Administration  | Name(s) Here | ✓ |   |   |   |
 | Update & Upgrade |  | ✓ |   |   |   |
