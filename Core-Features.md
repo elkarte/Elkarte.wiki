@@ -17,4 +17,3 @@
 | Search Engine Tracking |Enabling this feature will allow administrators to track search engines as they index your forum. |
 
 
-_This page is a stub. Please help improving it._
