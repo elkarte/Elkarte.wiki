@@ -2,23 +2,36 @@
 
 | Things To Add           | Name of Doc Writer(s)         | Doc Not Started | Doc Work In Progress | Doc Completed | Link To Document |
 |-----------------------|---------------------------|---------------------------|---------------------------| --------------------------- | --------------------------- |
-| Administration  | Name(s) Here | ✓ |   |   |   |
-| Update & Upgrade |  | ✓ |   |   |   |
-| Migration |  | ✓ |   |   |   |
+| Update & Upgrade  | Name(s) Here | ✓ |   |   |   |
+| Maillist Center |  | ✓ |   |   |   |
+| News and Newsletters |  | ✓ |   |   |   |
+| Package Manager |   | ✓ |   |   |   |
+| Core Features |   | ✓ |   |   |   |
+| Features and Options |   | ✓ |   |   |   |
 | Server Settings |   | ✓ |   |   |   |
-| Forum Settings |   | ✓ |   |   |   |
-| Permissions |   | ✓ |   |   |   |
-| Customization |   | ✓ |   |   |   |
-| Installation of Addons |   | ✓ |   |   |   |
-| Installation of Themes |   | ✓ |   |   |   |
-| Coding |   | ✓ |   |   |   |
-| Coding Addons |  | ✓ |   |   |   |
-| Coding Themes |   | ✓ |   |   |   |
-| Languages |   | ✓ |   |   |   |
-| Translation |   | ✓ |   |   |   |
-| Glossary |   | ✓ |   |   |   |
-| Installation | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Installation  |
+| Security and Moderation |   | ✓ |   |   |   |
+| Theme Management |   | ✓ |   |   |   |
+| Current Theme |   | ✓ |   |   |   |
+| Languages |  | ✓ |   |   |   |
+| Addon Settings |   | ✓ |   |   |   |
+| Boards |   | ✓ |   |   |   |
+| Posts and Topics |   | ✓ |   |   |   |
+| Smiley and Message Icons |   | ✓ |   |   |   |
+| Attachment and Avatars |   | ✓ |   |   |   |
+| Search |   | ✓ |   |   |   |
+| Calendar |   | ✓ |   |   |   |
+| Drafts |   | ✓ |   |   |   |
+| Members |   | ✓ |   |   |   |
 | Member Groups | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Member-Groups  |
+| Permissions|   | ✓ |   |   |   |
+| Ban List |   | ✓ |   |   |   |
+| Registration |   | ✓ |   |   |   |
+| Smiley and Message Icons |   | ✓ |   |   |   |
+| Smiley and Message Icons |   | ✓ |   |   |   |
+| Smiley and Message Icons |   | ✓ |   |   |   |
+| Smiley and Message Icons |   | ✓ |   |   |   |
+| Installation | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Installation  |
+
 
 
 **Here are the things already being worked on:**
