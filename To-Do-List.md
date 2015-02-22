@@ -2,8 +2,10 @@
 
 | Things To Add           | Name of Doc Writer(s)         | Doc Not Started | Doc Work In Progress | Doc Completed | Link To Document |
 |-----------------------|---------------------------|---------------------------|---------------------------| --------------------------- | --------------------------- |
+| Requirements |   | ✓ |   |   |   |
 | Installation | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Installation  |
 | Update & Upgrade  | Name(s) Here | ✓ |   |   |   |
+| Migration |   | ✓ |   |   |   |
 | Maillist Center |  | ✓ |   |   |   |
 | News and Newsletters |  | ✓ |   |   |   |
 | Package Manager |   | ✓ |   |   |   |
@@ -49,5 +51,4 @@
 
 
 Please Note: If you are creating any documents, please edit this page and state your name.
-
 
