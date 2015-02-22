@@ -1,23 +1,24 @@
 **Things to Add:**
 
-* Administration
-*  Update & Upgrade
-
-* Migration
-* Server Settings
-*  Forum Settings
-*  Permissions
-
-* Customization
-* Installation of Addons
-*  Installation of Themes
-*  Coding
-
-*  Coding Addons
-*  Coding Themes
-*  Languages
-*  Translation
-*  Glossary
+| Things To Add           | Names of Doc Writers         | Doc Not Started | Doc Work In Progress | Doc Completed | Link To Document |
+|-----------------------|---------------------------|---------------------------|---------------------------| --------------------------- | --------------------------- |
+| Administration  | Name(s) Here | ✓ |   |   |   |
+| Update & Upgrade | Name(s) Here | ✓ |   |   |   |
+| Migration | Name(s) Here | ✓ |   |   |   |
+| Server Settings | Name(s) Here  | ✓ |   |   |   |
+| Forum Settings | Name(s) Here  | ✓ |   |   |   |
+| Permissions | Name(s) Here  | ✓ |   |   |   |
+| Customization | Name(s) Here  | ✓ |   |   |   |
+| Installation of Addons | Name(s) Here  | ✓ |   |   |   |
+| Installation of Themes | Name(s) Here  | ✓ |   |   |   |
+| Coding | Name(s) Here  | ✓ |   |   |   |
+| Coding Addons | Name(s) Here  | ✓ |   |   |   |
+| Coding Themes | Name(s) Here  | ✓ |   |   |   |
+| Languages | Name(s) Here  | ✓ |   |   |   |
+| Translation | Name(s) Here  | ✓ |   |   |   |
+| Glossary | Name(s) Here  | ✓ |   |   |   |
+| Installation | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Installation  |
+| Member Groups | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Member-Groups  |
 
 
 **Here are the things already being worked on:**
@@ -25,13 +26,8 @@
 * Nothing yet
 
 
-**Things done:**
 
-* Guide on installing Elkarte; can be found by clicking https://github.com/elkarte/Elkarte/wiki/Installation
-* Information about Member Groups; can be found by clicking  https://github.com/elkarte/Elkarte/wiki/Member-Groups
-
-
-Please Note: If you are creating any documents, please edit this page and add the name of the doc, with your name in the "**Here are the things already being worked on:**" section. 
+Please Note: If you are creating any documents, please edit this page and state your name.
 
 
 
