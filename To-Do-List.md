@@ -9,7 +9,7 @@
 | Maillist Center |  | ✓ |   |   |   |
 | News and Newsletters |  | ✓ |   |   |   |
 | Package Manager |   | ✓ |   |   |   |
-| Core Features |   | ✓ |   |   |   |
+| Core Features | Mstcool  |  | ✓  |   | https://github.com/elkarte/Elkarte/wiki/Core-Features/_edit  |
 | Features and Options |   | ✓ |   |   |   |
 | Server Settings |   | ✓ |   |   |   |
 | Security and Moderation |   | ✓ |   |   |   |
@@ -45,4 +45,3 @@
 
 
 Please Note: If you are creating any documents, please edit this page and state your name.
-
