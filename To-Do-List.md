@@ -2,6 +2,7 @@
 
 | Things To Add           | Name of Doc Writer(s)         | Doc Not Started | Doc Work In Progress | Doc Completed | Link To Document |
 |-----------------------|---------------------------|---------------------------|---------------------------| --------------------------- | --------------------------- |
+| Installation | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Installation  |
 | Update & Upgrade  | Name(s) Here | ✓ |   |   |   |
 | Maillist Center |  | ✓ |   |   |   |
 | News and Newsletters |  | ✓ |   |   |   |
@@ -26,11 +27,18 @@
 | Permissions|   | ✓ |   |   |   |
 | Ban List |   | ✓ |   |   |   |
 | Registration |   | ✓ |   |   |   |
-| Smiley and Message Icons |   | ✓ |   |   |   |
-| Smiley and Message Icons |   | ✓ |   |   |   |
-| Smiley and Message Icons |   | ✓ |   |   |   |
-| Smiley and Message Icons |   | ✓ |   |   |   |
-| Installation | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Installation  |
+| Search Engines |   | ✓ |   |   |   |
+| Paid Subscriptions |   | ✓ |   |   |   |
+| Forum Maintenance |   | ✓ |   |   |   |
+| Logs |   | ✓ |   |   |   |
+| Scheduled Tasks |   | ✓ |   |   |   |
+| Mail |   | ✓ |   |   |   |
+| Reports |   | ✓ |   |   |   |
+| Installation of Addons |   | ✓ |   |   |   |
+| Installation of Themes |   | ✓ |   |   |   |
+| Language Installation |   | ✓ |   |   |   |
+| Language Translation |   | ✓ |   |   |   |
+
 
 
 
@@ -41,6 +49,5 @@
 
 
 Please Note: If you are creating any documents, please edit this page and state your name.
-
 
 
