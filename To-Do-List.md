@@ -2,9 +2,9 @@
 
 | Things To Add           | Name of Doc Writer(s)         | Doc Not Started | Doc Work In Progress | Doc Completed | Link To Document |
 |-----------------------|---------------------------|---------------------------|---------------------------| --------------------------- | --------------------------- |
-| Requirements |   | ✓ |   |   |   |
+| Requirements | Name(s) Here  | ✓ |   |   |   |
 | Installation | Mstcool |  |   | ✓  | https://github.com/elkarte/Elkarte/wiki/Installation  |
-| Update & Upgrade  | Name(s) Here | ✓ |   |   |   |
+| Update & Upgrade  |  | ✓ |   |   |   |
 | Migration |   | ✓ |   |   |   |
 | Maillist Center |  | ✓ |   |   |   |
 | News and Newsletters |  | ✓ |   |   |   |
@@ -41,12 +41,6 @@
 | Language Installation |   | ✓ |   |   |   |
 | Language Translation |   | ✓ |   |   |   |
 
-
-
-
-**Here are the things already being worked on:**
-
-* Nothing yet
 
 
 
