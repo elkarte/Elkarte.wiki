@@ -36,7 +36,7 @@
 | [Scheduled Tasks] (Scheduled Tasks)|   | ✓ |   |   |   
 | [Mail] (Mail)|   | ✓ |   |   |   
 | [Reports] (Reports)|   | ✓ |   |   |   
-| [Installation of Addons] (Installation of Addons)|   | ✓ |   |   |   
+| [Installation of Addons] (Installation of Addons)| Mstcool  |  |   | ✓  |   
 | [Installation of Themes] (Installation of Themes)|   | ✓ |   |   |   
 | [Language Installation] (Language Installation)|   | ✓ |   |   |   
 | [Language Translation] (Language Translation)|   | ✓ |   |   |   
