@@ -1,6 +1,6 @@
 [**ADMINISTRATION DOCUMENTATION**](Setup Home) > [**CUSTOMIZATION**](Customization-Home) > [**INSTALLATION**](Installation of Addons)
 
-**Please Note: this post assumes you have a downloaded mod that is ready to be installed onto a forum.**
+**Please Note: this post assumes you have downloaded the mod(s) that you would like to install on your forum.**
 
 Installing Addons onto an Elkarte forum is pretty simple and can be done in the following steps:
 
