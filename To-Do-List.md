@@ -24,7 +24,7 @@
 | [Search] (Search)|   | ✓ |   |   |  
 | [Calendar] (Calendar)|   | ✓ |   |   |  
 | [Drafts] (Drafts)|   | ✓ |   |   |  
-| [Members] (Members)|   | ✓ |   |   |  
+| [Members] (Members)|   |  |  ✓ |   |  
 | [Member Groups] (Member Groups) | Mstcool |  |   | ✓  | 
 | [Permissions] (Permissions)|   | ✓ |   |   |   
 | [Ban List] (Ban List)|   | ✓ |   |   |   
