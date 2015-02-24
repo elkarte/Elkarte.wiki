@@ -4,7 +4,7 @@
 |-----------------------|---------------------------|---------------------------|---------------------------| --------------------------- | 
 | [Requirements](Requirements) |   |  |   |  ✓ | 
 | [Installation] (Installation) | Mstcool |  |   | ✓  |
-| [Update and Upgrade] (Update & Upgrade)  | Mstcool |  | ✓ |   | 
+| [Update and Upgrade] (Update and Upgrade)  | Mstcool |  | ✓ |   | 
 | [Migration] (Migration) |   | ✓ |   |   |   |
 | [Maillist Center] (Maillist Center) |  | ✓ |   |   | 
 | [News and Newsletters] (News and Newsletters) |  | ✓ |   |   | 
