@@ -12,6 +12,8 @@ Things required to install ElkArte onto your website:
 
 ***
 
+**Please Note: "_Magic_quotes_" needs to be turned off in order to install ElkArte.**
+
 Once you have all the required items, follow the following steps:
 
 1. Download the ElkArte files files. Files can be found at https://github.com/elkarte/Elkarte/releases/tag/v1.0.2
