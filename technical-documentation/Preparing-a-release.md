@@ -30,8 +30,13 @@ git log --name-only --pretty=oneline --full-index master..patch_1-0-x | grep -vE
    * push online and send a PR to the ElkArte repository
 - [ ] Write a draft of the release announcement. It should consist of:
    * a general description of the release
-   * a *release notes* document including the major changes since the previous version (for development versions like alpha, beta and RC is the previous dev version, for final versions is the previous stable version8
+   * a *release notes* document including the major changes since the previous version (for development versions like alpha, beta and RC is the previous dev version, for final versions is the previous stable version).
    * a *known issues* document listing the major issues affecting the release (i.e. bugs not critical enough to be blocker, but potentially annoying)
+
+The following command helps writing the list of changes used in the *release notes*:
+```
+git log --pretty=format:'[*][bugfix] %s ([url=https://github.com/elkarte/Elkarte/commit/%h]ref[/url]).' --abbrev-commit
+```
 
 ## Packages creation check list:
 - [ ] Do a fresh clone of the repository
