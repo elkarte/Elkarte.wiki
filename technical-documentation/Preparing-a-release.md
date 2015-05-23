@@ -19,6 +19,7 @@ This checklist is intended to be used as a template for the preparation of any r
 ```
 git log --name-only --pretty=oneline --full-index master..patch_1-0-x | grep -vE '^[0-9a-f]{40} ' | sort | uniq
 ```
+- [ ] Verify that index.php, SSI.php, install.php and upgrade.php have the correct CURRENT_VERSION and CACHE_STALE.
 - [ ] commit detailed-version.js to gh-pages:
    * run ```generate_detailed-version.php``` from the root directory
    * move the newly generated ```detailed-version.js``` out of the package directory
