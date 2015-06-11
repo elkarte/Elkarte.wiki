@@ -11,19 +11,16 @@ This checklist is intended to be used as a template for the preparation of any r
 
 ## Before the release
 - [ ] Do a fresh clone of the repository
+- [ ] Verify that index.php, SSI.php, install.php and upgrade.php have the correct CURRENT_VERSION and CACHE_STALE.
 - [ ] generate detailed-version.js:
    * run ```generate_detailed-version.php``` from the root directory
    * move the newly generated ```detailed-version.js``` out of the package directory
    * delete ```generate_detailed-version.php```
-- [ ] Verify all the files changed during the preparation of the patch have the correct version number. The following git command can be used to have a list of all the files changed between two branches.
+   * **note**: ```generate_detailed-version.php``` will check that all the files changed during the preparation of the patch have the correct version number. The following git command is used by the script to obtain the list of files changed between two branches:
 ```
 git log --name-only --pretty=oneline --full-index master..patch_1-0-x | grep -vE '^[0-9a-f]{40} ' | sort | uniq
 ```
-- [ ] Verify that index.php, SSI.php, install.php and upgrade.php have the correct CURRENT_VERSION and CACHE_STALE.
 - [ ] commit detailed-version.js to gh-pages:
-   * run ```generate_detailed-version.php``` from the root directory
-   * move the newly generated ```detailed-version.js``` out of the package directory
-   * delete ```generate_detailed-version.php```
    * checkout the gh-pages branch (fetch the repository if necessary)
    * create a new branch
    * replace the file ```detailed-version.js``` with the one just generated
