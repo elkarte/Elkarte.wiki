@@ -1,0 +1,1 @@
+I am not sure where to put this as it is my first post.  My question is can my 1998 Ford Ranger 5 speed be towed on the flat I have had some conflicting advise.
