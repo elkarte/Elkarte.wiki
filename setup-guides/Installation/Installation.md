@@ -20,6 +20,7 @@ Once you have all the required items, follow the following steps:
 2. Once down, open up your web host and find your FTP access
 3. Open up your FTP and fill in the details (tutorials can be found on Google)
 4. Once connected, find the ElkArte files from your computer and upload them to the site's file manager (tutorials can be found on Google)
+5. Best to upload the entire zip file to your site's location and unzip it in place.
 
 ***
 
