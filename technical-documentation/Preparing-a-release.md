@@ -5,7 +5,9 @@ ElkArte uses the release system provided by github.
 
 A few days before the release [start a draft](https://github.com/elkarte/Elkarte/releases/new) of the release announcement.<br />
 In order to have a formatted result in the news section of the admin panel, remember to use html in the text of the release announcement.<br />
-Each release has at least two attachments: a zip and a tar.gz version of the install package.
+There are basically two kind of releases:
+* minor and major releases with two attachments (a zip with the install package and one with an upgrade),
+* micro releases with two attachments (a zip with the install package and one with a patch for the micro update)
 
 This checklist is intended to be used as a template for the preparation of any release.
 
