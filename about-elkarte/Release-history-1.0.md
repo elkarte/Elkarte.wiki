@@ -4,6 +4,9 @@
 
 ElkArte 1.0 is the first stable release of the project. A community driven open source software written in PHP, using Javascript, HTML5 and CSS for the front-end and supporting different DBMS (MySQL and PostgreSQL in /core/, SQLite as addon).
 
+#### ElkArte 1.0.5 - release date (Yet to be updated)
+
+
 #### ElkArte 1.0.4 - release date June 13th, 2015
   * [Release announcement](http://www.elkarte.net/community/index.php?topic=2671.0)
   * [Changes since 1.0.3](https://github.com/elkarte/Elkarte/issues?q=milestone%3A1.0.4+is%3Aclosed+is%3Aissue)
