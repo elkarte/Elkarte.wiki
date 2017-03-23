@@ -1,0 +1,1 @@
+trying to make a page linked from the admin config page
