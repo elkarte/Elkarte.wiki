@@ -12,3 +12,5 @@ Need more than a regular cup of coffee?  Then theme and addons are the way to go
 
 ## [**Languages**](Languages Home)
 Need more languages or just a different one that the default, then these guides will show you what is available.
+
+##How do I ...
