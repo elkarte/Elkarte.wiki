@@ -11,3 +11,5 @@ Installing Addons onto an Elkarte forum is pretty simple and can be done in the 
 
 Voila! There you have it! 
 
+The complete list of current Addons can be found at http://addons.elkarte.net/
+
