@@ -1,0 +1,1 @@
+Fill out the required details appropriately and click register, you'll get a mail, a notification confirming your registration . Thereafter, simply login with the info you filled in.
