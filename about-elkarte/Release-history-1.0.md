@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**ABOUT**](About-Home) > [**RELEASE HISTORY**](Release history 1.0)
+[**HOME**](Home) > [**ABOUT**](About-Home) > [**RELEASE HISTORY**](Release-history-1.0)
 
 # [Release History](https://github.com/elkarte/Elkarte/releases) for ElkArte 1.0
 
