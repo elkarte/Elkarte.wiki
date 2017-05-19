@@ -1,10 +1,10 @@
 [**HOME**](Home) > [**ABOUT**](About-Home) > [**ABOUT**](About)
 
 ## What is ElkArte?
-ElkArte is a modern, free, open source, message board / forum software written primarily in PHP and SQL with a BSD license. See our [Release history](Release history 1.0)
+ElkArte is a modern, free, open source, message board / forum software written primarily in PHP and SQL with a BSD license. See our [Release history](Release-history-1.0)
 
 ## What's the history?
-ElkArte is a fork of the Simple Machines Forum software. ElkArte started out in 2012 in the form of Dialogo, before changing name in late 2012 to ElkArte.  
+ElkArte started out in 2012 in the form of Dialogo, before changing its name in late 2012 to ElkArte.  
 
 ElkArte may be a new project but comes from a long family history in the forum world. YaBB kicked off the show written initially by Zef Hemel in 2000 using Perl, before being splintered into the PHP edition YaBB SE by Jeff Lewis and Joseph Fung in 2001, SMF became the secret creation of Unknown W. Brackets to be shown to the world in 2003. 
 
