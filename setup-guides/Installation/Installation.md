@@ -16,7 +16,7 @@ Things required to install ElkArte onto your website:
 
 Once you have all the required items, follow the following steps:
 
-1. Download the ElkArte files. Files can be found at https://github.com/elkarte/Elkarte/releases/download/v1.0.7/ElkArte_v1-0-7_install.zip
+1. Download the ElkArte files. Files can be found at https://github.com/elkarte/Elkarte/releases/download/v1.0.10/ElkArte_v1-0-10_install.zip
 2. Once downloaded, extract the zip
 3. Now upload the extracted files to your host using FTP (tutorials can be found on Google)
 
