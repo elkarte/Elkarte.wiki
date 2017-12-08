@@ -13,8 +13,8 @@ This checklist is intended to be used as a template for the preparation of any r
 
 ## Before the release
 - [ ] Do a fresh clone of the repository
-- [ ] Verify that index.php, SSI.php, install.php and upgrade.php have the correct CURRENT_VERSION and CACHE_STALE.
-- [ ] generate detailed-version.js:
+- [ ] Verify that bootstrap.php has the correct CURRENT_VERSION and CACHE_STALE.
+- [ ] Generate detailed-version.js:
    * run ```generate_detailed-version.php``` from the root directory
    * move the newly generated ```detailed-version.js``` out of the package directory
    * delete ```generate_detailed-version.php```
@@ -22,46 +22,25 @@ This checklist is intended to be used as a template for the preparation of any r
 ```
 git log --name-only --pretty=oneline --full-index master..patch_1-0-x | grep -vE '^[0-9a-f]{40} ' | sort | uniq
 ```
-- [ ] commit detailed-version.js to gh-pages:
+- [ ] Commit detailed-version.js to gh-pages:
    * checkout the gh-pages branch (fetch the repository if necessary)
    * create a new branch
    * replace the file ```detailed-version.js``` with the one just generated
    * commit the changes
    * push online and send a PR to the ElkArte repository
-- [ ] create a pull request from the release branch (e.g. patch_1-0-x) to the master branch
+- [ ] Create a pull request from the release branch (e.g. patch_1-0-x) to the master branch
 - [ ] Write a draft of the release announcement. It should consist of:
-   * a general description of the release
-   * a *release notes* document including the major changes since the previous version (for development versions like alpha, beta and RC is the previous dev version, for final versions is the previous stable version).
-   * a *known issues* document listing the major issues affecting the release (i.e. bugs not critical enough to be blocker, but potentially annoying)
+  * a general description of the release
+  * a _release notes_ document including the major changes since the previous version (for development versions like alpha, beta and RC is the previous dev version, for final versions is the previous stable version).
+  * a _known issues_ document listing the major issues affecting the release (i.e. bugs not critical enough to be blocker, but potentially annoying)
 
-The following command helps writing the list of changes used in the *release notes*:
+The following command helps writing the list of changes used in the _release notes_:
+
 ```
 git log --pretty=format:'[*][bugfix] %s ([url=https://github.com/elkarte/Elkarte/commit/%h]ref[/url]).' --abbrev-commit
 ```
-
 ## Packages creation check list:
-- [ ] Do a fresh clone of the repository
-- [ ] From the install directory, move the following files to the base directory:
-   * Settings.php
-   * Settings_bak.php
-   * install.php
-   * db_last_error.php
-   * install_1-0_mysql.sql
-   * install_1-0_postgresql.sql
-- [ ] remove the following files and directories:
-   * .git
-   * .gitattributes
-   * .gitignore
-   * .scrutinizer.yml
-   * .travis.yml
-   * CONTRIBUTING.md
-   * DCO.txt
-   * phpdoc.yml
-   * README.md
-   * docs
-   * install
-   * tests
-- [ ] create a package with the remaining files
+- [ ] From the _root_ directory, run the release_tools/build.sh (e.g. `sh release_tools/build.sh development 1.1 beta2`), this will generate the package with the appropriate files
 
 ## Complete the release
 - [ ] Merge the pull request for the detailed-version.js update
