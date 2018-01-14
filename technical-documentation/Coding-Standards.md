@@ -22,7 +22,7 @@ Few cases are not yet implemented:
 ## General
 * Use the Allman indentation style.
 * Use tabs to indent code, not spaces.
-* No need for brackets with one line of code after a control structure.
+* Try to always use brackets, even with one line of code after a control structure.
 * No space after function name and before (); i.e. fooBar($var1, $var2);
 * Space before and after the equal sign. i.e. $var = '';
 * Each statement should be on its own line.
