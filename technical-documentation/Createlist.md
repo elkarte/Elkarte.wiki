@@ -37,33 +37,33 @@ The createList() class takes an array of values and produces input and display f
  * __params__ - _optional_, an array of parameters that will be passed to the function
 * __base_href__ - _optional_ (mandatory if items_per_page is present), the href to be user to construct the page index
 * __get_items__ - __mandatory__, an associative array that allows find the values of elements of the list, it can contain the following parameters:
- * __file__ - _optional_ a file (including path) to include
- * __function__ - __mandatory__, the function that returns the values of the elements
- * __params__ - _optional_, an array of parameters that will be passed to the function
+  * __file__ - _optional_ a file (including path) to include
+  * __function__ - __mandatory__, the function that returns the values of the elements
+  * __params__ - _optional_, an array of parameters that will be passed to the function
 * __title__ - _optional_, the title of the table
 * __start_var_name__ - _optional_, the starting variable name (__not so sure__)
 * __default_sort_col__ - _optional_, the default column used to sort the table
 * __width__ - _optional_, the width of the table
 * __request_vars__ - __optional__, an associative array of values that can be taken from $_REQUEST to define the sorting (__no idea what I'm writing__), it can contain:
- * __sort__ - _optional_, a $_GET variable name that define the column to sort
- * __desc__ - _optional_, a $_GET variable name to define if the column should be sorted ascending or descending
+  * __sort__ - _optional_, a $_GET variable name that define the column to sort
+  * __desc__ - _optional_, a $_GET variable name to define if the column should be sorted ascending or descending
 * __form__ - _optional_, an associative array of data to create a form, it can contain:
- * __hidden_fields__ - _optional_, an associative array in the form $key => $value that will be translated in hidden fields where $key will be the name of the field and $value the value (it contains by default the session data).
- * __token__ - _optional_, a token name to be included as hidden field of the form
- * __include_start__ - _optiolnal_, boolean, if true include the starting page as hidden field (requires start_var_name)
- * __include_sort__ - _optional_, booloean, if true add the parameter so that sorting remains the same after submitting
+  * __hidden_fields__ - _optional_, an associative array in the form $key => $value that will be translated in hidden fields where $key will be the name of the field and $value the value (it contains by default the session data).
+  * __token__ - _optional_, a token name to be included as hidden field of the form
+  * __include_start__ - _optiolnal_, boolean, if true include the starting page as hidden field (requires start_var_name)
+  * __include_sort__ - _optional_, booloean, if true add the parameter so that sorting remains the same after submitting
 * __no_items_label__ - _optional_, a string to show when there are no items in the list
 * __no_items_align__ - _optional_, value for the HTML property align (left, right, center, justify)
 * __additional_rows__ - _optional_, an associative array or arrays that can contain HTML elements to be presented in different places on the list (supported positions are: top_of_list, after_title, above_column_headers, below_table_data, bottom_of_list), the position is the index of the associative array, than each array inside a certain position can contain:
- * __value__ - __mandatory__, the HTML that will be inserted in the specified position
- * __class__ - _optional_, the name of a css class to style the element
- * __style__ - _optional_, a css in-line style that will be applied to the element
+  * __value__ - __mandatory__, the HTML that will be inserted in the specified position
+  * __class__ - _optional_, the name of a css class to style the element
+  * __style__ - _optional_, a css in-line style that will be applied to the element
 * __javascript__ - _optional_, raw javascript that will be inserted at the end of the list
 * __list_menu__ - _optional_, an associative array that holds all the data to create a menu:
- * __show_on__ - _optional_, where the menu should be created (can be _both_, _top_, _bottom_)
- * __style__ - __mandatory__, can be _button_ or _tabs_
- * __position__ - __mandatory__, the position of the tabs/buttons, it can be _left_ or _right_ (default is left)
- * __links__ - __mandatory__, an array of associative data with the information to create the menu:
-  * __is_selected__ - __mandatory__, boolean, true if the menu item is selected
-  * __href__ - __mandatory__, the url to be used for the menu
-  * __label__ - __mandatory__, the name of the menu
+  * __show_on__ - _optional_, where the menu should be created (can be _both_, _top_, _bottom_)
+  * __style__ - __mandatory__, can be _button_ or _tabs_
+  * __position__ - __mandatory__, the position of the tabs/buttons, it can be _left_ or _right_ (default is left)
+  * __links__ - __mandatory__, an array of associative data with the information to create the menu:
+    * __is_selected__ - __mandatory__, boolean, true if the menu item is selected
+    * __href__ - __mandatory__, the url to be used for the menu
+   * __label__ - __mandatory__, the name of the menu
