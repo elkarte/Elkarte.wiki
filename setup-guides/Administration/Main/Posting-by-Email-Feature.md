@@ -12,6 +12,7 @@ The mailist / post by email feature allows users of your forum to reply to the s
 [New Topics]( #post_topics )  
 
 <a name="post_features"/>
+
 ## Features
  
 Using **email** your users will be able to:
