@@ -1,23 +1,14 @@
 [**DEVELOPER DOCUMENTATION**](Tech Home) > [**CODING STANDARDS**](Coding Standards)
 # Coding Standards
 ## Naming Conventions
-* Naming class names should be Camel_Case format.
+* Naming class names should be PascalCase format.
 * Private functions and variables should start with a \_ i.e. private _foo_bar()
 * Function names and variables may use either delimiter_separated_words or caseSeparated words
 * The name of the variable or function should describe what it is or does. i.e. $message_settings not $mset
 * The name of the function or method should signify what the object is being used for, not where it is to be used, $action_save
 
-### Autoloading (starting with 1.1)
-* Class name Camel_Case => Corresponding file name CamelCase.class.php
-* Class name Camel_Controller => Corresponding file name Camel.controller.php
-* Class name Camel_Search => Corresponding file name SearchAPI-Camel.class.php
-* Class name Camel_Display => Corresponding file name Subscriptions-Came.class.php
-* Class name Camel_Payment => Corresponding file name Subscriptions-Came.class.php
-
-Few cases are not yet implemented:
-* Class name Verification_Controls_Classname
-* Class name Database_Classname
-* Class name DbSearch_Classname
+### Autoloading (starting with 2.0)
+* PRS-4 compatible, see https://www.php-fig.org/psr/psr-4/ for details
 
 ## General
 * Use the Allman indentation style.
