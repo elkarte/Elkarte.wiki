@@ -1,4 +1,4 @@
-[**ADMINISTRATION DOCUMENTATION**](Setup Home) > [**CUSTOMIZATION**](Customization-Home)
+[**ADMINISTRATION DOCUMENTATION**](Setup Home) > [**CUSTOMIZATION**](Customization Home)
 
 - [[Installation of Addons]]
 - [[Installation of Themes]]
