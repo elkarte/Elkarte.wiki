@@ -1,7 +1,5 @@
 # Registering
 
-Fill out the required details appropriately and click register, you'll get a mail, a notification confirming your registration . Thereafter, simply login with the info you filled in.
-
 Registering enables a user to maintain a consistent identity while posting and keep track of what they have read, no matter where they are working from or what computer they are using. They will be able to fill out a **personal Profile** and gain access to the built-in **Personal Message** system. They will also be able to subscribe to e-mail notifications, monitor their forum activity and more.
 
 ## When and How to Register
