@@ -6,11 +6,12 @@ BBCodes allow you to give some flair to your posts. Most work with an opening an
 [b]bold text[/b]
 ```
 
-The `[b]` opens the bold element, the text inside will be bolded, and the `[/b]` tells the system to quite making things bold from there on. BBCodes can be nested for combined effect:
+The `[b]` opens the bold element, the text inside will be **bolded**, and the `[/b]` tells the system to quite making things bold from there on. BBCodes can be nested for combined effect:
 
 ```
 [i][b]bold italic text[/b][/i]
 ```
+will result in _**bold italic text**_
 
 Be aware that the order of closing needs to be the same as the order of opening.
 
@@ -27,7 +28,6 @@ color
 email
 footnote
 font
-ftp
 hr
 i
 img
@@ -36,6 +36,7 @@ left
 li
 list
 me
+member
 nobbc
 pre
 quote
