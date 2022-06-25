@@ -52,3 +52,8 @@ https://www.elkarte.net/community/index.php?action=.xml;sa=members;limit=15
 
 **Example:**
 https://www.elkarte.net/community/index.php?action=.xml;sa=profile;u=2
+
+***
+
+### Notes
+Do take in consideration that unless the feed reader supports some of way to authenticate to your site, the posts shown in the feed will always be the ones visible to guests and no others.
