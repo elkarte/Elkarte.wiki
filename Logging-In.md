@@ -1,3 +1,5 @@
+[**HOME**](Home) > [**USER DOCUMENTATION**](<User Home>) > [**LOGIN**](<Logging_In>)
+
 # The Login Screen
 
 You must login after registration and after being logged out of a previous visit.  To do so select the "Log in" option of the main menu. The login screen has several fields available.
