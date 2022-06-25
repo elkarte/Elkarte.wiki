@@ -1,3 +1,5 @@
+[**HOME**](Home) > [**USER DOCUMENTATION**](<User Home>) > [**Registering**](Registering)
+
 # Registering
 
 Registering enables a user to maintain a consistent identity while posting and keep track of what they have read, no matter where they are working from or what computer they are using. They will be able to fill out a **personal Profile** and gain access to the built-in **Personal Message** system. They will also be able to subscribe to e-mail notifications, monitor their forum activity and more.
