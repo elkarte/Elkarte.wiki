@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**USER DOCUMENTATION**](<User Home>) > [**Registering**](Registering)
+[**HOME**](Home) > [**USER DOCUMENTATION**](<User Home>) > [**REGISTERING**](Registering)
 
 # Registering
 
