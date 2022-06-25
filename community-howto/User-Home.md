@@ -8,7 +8,7 @@ Welcome to ElkArte Community Wiki
 ElkArte is the elegant, effective, powerful and free forum software solution that allows users to communicate in discussion topics on a given subject in a clever and organized manner. Furthermore, it has a number of powerful features which end users can take advantage of. Help for many of ElkArte's features can be found below.
 
 [Registering](Registering) - Many forums require users to register to gain full access.  
-[Logging In](Logging_In) - Once registered, users must login to access their account.  
+[Logging In](<Logging In>) - Once registered, users must login to access their account.  
 [Profile](Profile) - Each member has their own personal profile.  
 [Search](Search) - Searching is an extremely helpful tool for finding information in posts and topics.  
 [Posting](Posting) - The whole point of a forum, posting allows users to express themselves.  
