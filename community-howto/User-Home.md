@@ -13,7 +13,7 @@ ElkArte is the elegant, effective, powerful and free forum software solution tha
 [Search](Search) - Searching is an extremely helpful tool for finding information in posts and topics.  
 [Posting](Posting) - The whole point of a forum, posting allows users to express themselves.  
 [Bulletin Board Code (BBC)](BBC) - Posts can be spiced up with a little BBC.  
-[Personal Messages](Personal_messages) - Users can send personal messages to each other.  
+[Personal Messages](<Personal Messages>) - Users can send personal messages to each other.  
 [Memberlist](Memberlist) - The memberlist shows all the members of a forum.  
 [Calendar](Calendar) - Users can keep track of events, holidays, and birthdays with the calendar.  
 [Features](Features) - Here is a list of the most popular features in ElkArte.  
