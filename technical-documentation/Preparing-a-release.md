@@ -17,6 +17,7 @@ This checklist is intended to be used as a template for the preparation of any r
 - [ ] Verify that installcore.php has the correct CURRENT_VERSION.
 - [ ] Generate detailed-version.js:
    * run ```generate_detailed-version.php``` from the root directory
+      * specify b=[patch branch to compare against main] and v=[version level of patch] `generate_detailed-version.php?b=patch_1-1-9&v=1.1.9`
    * move the newly generated ```detailed-version.js``` out of the package directory
    * delete ```generate_detailed-version.php```
    * **note**: ```generate_detailed-version.php``` will check that all the files changed during the preparation of the patch have the correct version number. The following git command is used by the script to obtain the list of files changed between two branches:
