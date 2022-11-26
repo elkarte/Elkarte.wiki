@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**DEVELOPER DOCUMENTATION**](Tech Home)
+[**HOME**](Home) > [**DEVELOPER DOCUMENTATION**](<Tech Home>)
 # [[/images/developer.png]]Developer Documentation
 
 Here on the wiki, we document areas of the code which are useful to keep at hand and parse quickly. Below you will find various functions and variables documented.
