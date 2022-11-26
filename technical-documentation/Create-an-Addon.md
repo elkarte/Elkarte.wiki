@@ -1,4 +1,4 @@
-[**DEVELOPER DOCUMENTATION**](Tech Home) > [**ADDON**](Create an Addon)
+[**DEVELOPER DOCUMENTATION**](<Tech Home>) > [**ADDON**](<Create an Addon>)
 
 # File formats
 
