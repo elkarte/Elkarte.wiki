@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**SETUP**](Setup Home)
+[**HOME**](Home) > [**SETUP**](<Setup Home>)
 # [[/images/wrench.png]]Admin / Setup Documentation
 
 ## [Installation](Installation-Home)
