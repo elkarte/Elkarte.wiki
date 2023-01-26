@@ -5,7 +5,7 @@ Here on the wiki, we document areas of the code which are useful to keep at hand
 
 ## High Level Overview
 * [Architecture](Architecture)
-* [Coding Standards](Coding Standards)
+* [Coding Standards](<Coding-Standards>)
 * [Database Layer](Database-layer)
 * [MVC](Mvc)
 * [Release](Preparing-a-release)
