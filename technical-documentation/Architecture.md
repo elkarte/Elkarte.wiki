@@ -1,4 +1,4 @@
-[**DEVELOPER DOCUMENTATION**](Tech Home) > [**ARCHITECTURE**](Architecture)
+[**DEVELOPER DOCUMENTATION**](<Tech Home>) > [**ARCHITECTURE**](Architecture)
 # Architecture
 
 ## Roles
