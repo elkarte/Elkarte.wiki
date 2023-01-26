@@ -42,7 +42,8 @@ The following command helps writing the list of changes used in the _release not
 git log --pretty=format:'[*][bugfix] %s ([url=https://github.com/elkarte/Elkarte/commit/%h]ref[/url]).' --abbrev-commit
 ```
 ## Packages creation check list:
-- [ ] From the _root_ directory, run the release_tools/build.sh (e.g. `sh release_tools/build.sh development 1.1 beta2`), this will generate the package with the appropriate files
+- [ ] From the _root_ directory, run the release_tools/build.sh (e.g. `bash release_tools/build.sh patch_1-1-9 1.1 9`)
+- [ ] The above command will clone the current ElkArte repo to subdirectory, change to the specified branch, remove extraneous files and generate a zip install file.  In this example `ElkArte_v1-1-9_install.zip`
 
 ## Patch creation check list:
 - [ ] Fetch the latest version of [`patch_to_mod.php`](https://github.com/elkarte/tools/blob/master/addon_scripts/patch_to_mod.php) from the ElkArte Tools repository and place it in your forum root directory.
