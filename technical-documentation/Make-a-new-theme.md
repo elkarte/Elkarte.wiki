@@ -1,4 +1,4 @@
-[**DEVELOPER DOCUMENTATION**](Tech Home) > [**Themes**](Make a new theme)
+[**DEVELOPER DOCUMENTATION**](<Tech Home>) > [**Themes**](<Make a new theme>)
 # Themes
 You can customize the look and feel of the forum by themes. The following steps will create a new theme, called NewTheme:
 
