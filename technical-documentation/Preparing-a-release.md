@@ -45,7 +45,7 @@ git log --pretty=format:'[*][bugfix] %s ([url=https://github.com/elkarte/Elkarte
 - [ ] From the _root_ directory, run the release_tools/build.sh (e.g. `sh release_tools/build.sh development 1.1 beta2`), this will generate the package with the appropriate files
 
 ## Patch creation check list:
-- [ ] Fetch the latest version of `patch_to_mod.php` from the ElkArte Tools repository and place it in your forum root directory.
+- [ ] Fetch the latest version of [`patch_to_mod.php`](https://github.com/elkarte/tools/blob/master/addon_scripts/patch_to_mod.php) from the ElkArte Tools repository and place it in your forum root directory.
 - [ ] Modify the `$ignore_during_install` variable as required for the release.  This allows you to skip files and directories.
 - [ ] Generate a diff between the current release branch and the new patch branch for example `git diff --stat -p ElkArte/master..ElkArte/patch_1-1-9`
 - [ ] Point your browser to the `patch_to_mod.php` file and fill in the fields, use the output from the above command as the git diff file.
