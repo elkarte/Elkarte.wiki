@@ -1,4 +1,4 @@
-[**DEVELOPER DOCUMENTATION**](Tech Home) > [**MVC STRUCTURE**](Mvc)
+[**DEVELOPER DOCUMENTATION**](<Tech Home>) > [**MVC STRUCTURE**](Mvc)
 # MVC structure
 
 The Core software is moving towards a general MVC-type architecture, with our own specific flavor.
