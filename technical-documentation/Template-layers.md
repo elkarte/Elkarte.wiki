@@ -1,4 +1,4 @@
-[**DEVELOPER DOCUMENTATION**](Tech Home) > [**TEMPLATE LAYERS**](Template-layers)
+[**DEVELOPER DOCUMENTATION**](<Tech Home>) > [**TEMPLATE LAYERS**](Template-layers)
 # Templates
 Each theme is organized in templates (i.e. any of the php files in the theme's directory ending in ```.template.php```).
 Each template (in other words each file) can contain three kind of functions:
