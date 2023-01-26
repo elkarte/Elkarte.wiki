@@ -1,4 +1,4 @@
-[**DEVELOPER DOCUMENTATION**](Tech Home) > [**IS_ACTIVATED**](is_activated)
+[**DEVELOPER DOCUMENTATION**](<Tech Home>) > [**IS_ACTIVATED**](is_activated)
 # is_activated Variable
 This variable holds various numerical values based on the current  user activation status.  The values to meanings are as follows:
 * __0__ - waiting for email activation
