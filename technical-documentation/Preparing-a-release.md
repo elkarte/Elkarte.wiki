@@ -1,4 +1,4 @@
-[**DEVELOPER DOCUMENTATION**](Tech Home) > [**RELEASE**](Prepairing a release)
+[**DEVELOPER DOCUMENTATION**](<Tech Home>) > [**RELEASE**](<Prepairing a release>)
 # Prepare a release!
 
 ElkArte uses the release system provided by github.
@@ -43,6 +43,13 @@ git log --pretty=format:'[*][bugfix] %s ([url=https://github.com/elkarte/Elkarte
 ```
 ## Packages creation check list:
 - [ ] From the _root_ directory, run the release_tools/build.sh (e.g. `sh release_tools/build.sh development 1.1 beta2`), this will generate the package with the appropriate files
+
+## Patch creation check list:
+- [ ] Get the latest version of patch_to_mod.php from the ElkArte Tools repository and place it in forum root
+- [ ] Modify the `$ignore_during_install` variable as required for the release.
+- [ ] Generate a diff between the current release branch and the new patch branch for example `git diff --stat -p ElkArte/master..ElkArte/patch_1-1-9`
+- [ ] Point your browser to the `patch_to_mod.php` file and fill in the fields, use the output from the above command
+- [ ] Patch file will be created in the packages directory
 
 ## Complete the release
 - [ ] Merge the pull request for the detailed-version.js update
