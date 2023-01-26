@@ -1,4 +1,4 @@
-[**DEVELOPER DOCUMENTATION**](<Tech Home>) > [**CODING STANDARDS**](<Coding-Standards>)
+[**DEVELOPER DOCUMENTATION**](<Tech Home>) > [**CODING STANDARDS**](<Coding Standards>)
 # Coding Standards
 ## Naming Conventions
 * Naming class names should be PascalCase format.
