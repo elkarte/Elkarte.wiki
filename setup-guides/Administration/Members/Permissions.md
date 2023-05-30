@@ -47,8 +47,8 @@ If you set group A to `[X]` above, then anyone with Group C membership has the p
 
 Hope this helps explain the permission logic.  In summary:
 
-| Group A | Group B | Result for permission | explanation |
-:-------: | :-----: | --------------------- | ----------- |
+| Group A | Group B | Result | Explanation |
+:-------: | :-----: | -------| ----------- |
 A | A | allowed | Not specifically denied
 A | X | allowed | A beats X
 A | D | not allowed | D always beats A
