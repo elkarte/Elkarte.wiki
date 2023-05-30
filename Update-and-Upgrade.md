@@ -1,4 +1,4 @@
-[**INSTALLATION**](Installation-Home) > [**UPDATE AND UPGRADE**](Update and Upgrade)
+[**INSTALLATION**](Installation-Home) > [**UPDATE AND UPGRADE**](<Update and Upgrade>)
 
 **Upgrade**
 
