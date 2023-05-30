@@ -4,11 +4,11 @@
 
 # Board Permissions
 Permissions are powerful, and can be confusing, as they are set for each individual permission to one of three options rather than just on or off.
-```
-"[D]" means any/every member of that group is explicitly denied permission (regardless of any other group memberships).
-'[X]" means (conditional) denied permission, denied unless the user is also a member of a group that has permission `[A]`.
-"[A]" means (conditional) granted permission, granted unless the user is also a member of a group that is explicitly denied `[D]` permission.
-```
+
+- `[D]` means any/every member of that group is explicitly denied permission (regardless of any other group memberships).
+- `[X]` means (conditional) denied permission, denied unless the user is also a member of a group that has permission `[A]`.
+- `[A]` means (conditional) granted permission, granted unless the user is also a member of a group that is explicitly denied `[D]` permission.
+
 Here are how board permissions work by use of several examples.
 * Assume a user is assigned to member group A.  If you set the access permissions for the board this way..
 ```
