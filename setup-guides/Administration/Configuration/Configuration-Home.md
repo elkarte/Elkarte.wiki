@@ -1,4 +1,4 @@
-[**SETUP**](Setup Home) > [**ADMINISTRATION**](Administration-Home) > [**CONFIGURATION**](Configuration-Home)
+[**SETUP**](<Setup Home>) > [**ADMINISTRATION**](Administration-Home) > [**CONFIGURATION**](Configuration-Home)
 
 - [[Core Features]]
 - [[Features and Options]]
