@@ -1,4 +1,4 @@
-[**ADMINISTRATION DOCUMENTATION**](Setup Home) > [**INSTALLATION**](Installation)
+[**ADMINISTRATION DOCUMENTATION**](<Setup Home>) > [**INSTALLATION**](Installation)
 
 ElkArte is pretty simple to install! 
 
