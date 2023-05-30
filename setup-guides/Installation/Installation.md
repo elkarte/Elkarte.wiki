@@ -5,9 +5,9 @@ ElkArte is pretty simple to install!
 Things required to install ElkArte onto your website:
 
 * 15 Minutes (Less or more, depending on your internet speed)
-* PHP 5.2+ (5.3.0 recommended)
-* MySQL 5.0.19 or Postgresql 8.3
-* FTP (Filezilla recommended)
+* PHP 7.0+ (7.1+ recommended)
+* MySQL 5.6+ or Postgresql 9.6+
+* FTP
 * Web Host 
 
 ***
@@ -16,7 +16,7 @@ Things required to install ElkArte onto your website:
 
 Once you have all the required items, follow the following steps:
 
-1. Download the ElkArte files. Files can be found at https://github.com/elkarte/Elkarte/releases/download/v1.0.10/ElkArte_v1-0-10_install.zip
+1. Download the most recent ElkArte files. Files can be found at https://github.com/elkarte/Elkarte/releases
 2. Once downloaded, extract the zip
 3. Now upload the extracted files to your host using FTP (tutorials can be found on Google)
 
