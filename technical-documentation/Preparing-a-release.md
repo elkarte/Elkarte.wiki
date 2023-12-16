@@ -4,7 +4,7 @@
 ElkArte uses the release system provided by github.
 
 A few days before the release [start a draft](https://github.com/elkarte/Elkarte/releases/new) of the release announcement.<br />
-In order to have a formatted result in the news section of the admin panel, remember to use HTML in the text of the release announcement.<br />As of 1.1.10 you can also use basic MD (headers, list, strong) in the announcement and it will present as formatted in the admin panel
+In order to have a formatted result in the news section of the admin panel, remember to use HTML in the text of the release announcement.<br />As of 1.1.10 you can also use basic MD (headers, list, strong) in the announcement and it will present as formatted in the admin pane.<br />
 There are basically two kind of releases:
 * minor and major releases with two attachments (a zip with the install package and one with an upgrade),
 * micro releases with two attachments (a zip with the install package and one with a patch for the micro update)
