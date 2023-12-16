@@ -13,7 +13,7 @@ This checklist is intended to be used as a template for the preparation of any r
 
 ## Before the release
 - [ ] Do a fresh clone of the repository
-- [ ] Verify that bootstrap.php has the correct CURRENT_VERSION and CACHE_STALE.
+- [ ] Verify that bootstrap.php has the correct CURRENT_VERSION/FORUM_VERSION and CACHE_STALE.
 - [ ] Verify that installcore.php has the correct CURRENT_VERSION.
 - [ ] Generate detailed-version.js:
    * run ```generate_detailed-version.php``` from the root directory
