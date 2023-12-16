@@ -16,7 +16,7 @@ This checklist is intended to be used as a template for the preparation of any r
 - [ ] Verify that bootstrap.php has the correct FORUM_VERSION and CACHE_STALE.
 - [ ] Verify that installcore.php has the correct CURRENT_VERSION.
 - [ ] Generate detailed-version.js:
-   * run ```generate_detailed-version.php``` from the root directory
+   * run ```generate_detailed-version.php``` from the root directory, the file can be found in the `release_tools` directory.
       * specify b=[patch branch to compare against main] and v=[version level of patch] `generate_detailed-version.php?b=patch_1-1-9&v=1.1.9`
    * move the newly generated ```detailed-version.js``` out of the package directory
    * delete ```generate_detailed-version.php```
